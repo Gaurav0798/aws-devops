@@ -2,6 +2,8 @@ version: 0.2
 
 # AWS CodeBuild buildspec for Docker image build and push to ECR
 
+
+
 env:
   variables:
     DOCKER_BUILDKIT: "1"

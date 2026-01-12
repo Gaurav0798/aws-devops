@@ -2,6 +2,7 @@
 # AWS CodeBuild Project
 # ========================================
 
+
 # S3 Bucket for Build Artifacts
 resource "aws_s3_bucket" "artifacts" {
   bucket        = "${var.project_name}-pipeline-artifacts-${data.aws_caller_identity.current.account_id}"
